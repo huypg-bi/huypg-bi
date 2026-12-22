@@ -7,10 +7,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Công nghệ. Công nghệ thường dùng: React, Next.js, React Native, Flutter, JavaScript, TypeScript, Tailwind CSS, Three.js, Node.js, Go, Java, PostgreSQL, FastAPI, Git, Docker, Vercel." width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Số liệu GitHub. 845 commits, 31 PRs, 9 issues, 27 stars, 14 repos. Đây là dữ liệu mẫu." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Ngôn ngữ. Tỉ lệ ngôn ngữ: TypeScript 39.6%, JavaScript 29.2%, Go 14.2%, Python 8.5%, Khác 8.5%. Đây là dữ liệu mẫu." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="Số liệu GitHub. 699 commits, 204 PRs, 30 issues, 0 stars, 10 repos." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Ngôn ngữ. Tỉ lệ ngôn ngữ: JavaScript 62.7%, Go 13.8%, TypeScript 8.1%, CSS 6.4%, Khác 9.1%." width="49%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Chuỗi đóng góp. Đồ thị đóng góp 12 tháng gần nhất. Tổng 1030 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 34 ngày. Đây là dữ liệu mẫu." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Chuỗi đóng góp. Đồ thị đóng góp 12 tháng gần nhất. Tổng 776 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 12 ngày." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" alt="Dự án nổi bật. 4 dự án chọn lọc trên GitHub." width="100%"></picture>
 

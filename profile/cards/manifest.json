@@ -38,13 +38,13 @@
       "cards": [
         {
           "id": "stats",
-          "alt": "Số liệu GitHub. 845 commits, 31 PRs, 9 issues, 27 stars, 14 repos. Đây là dữ liệu mẫu.",
+          "alt": "Số liệu GitHub. 699 commits, 204 PRs, 30 issues, 0 stars, 10 repos.",
           "w": 630,
           "h": 400
         },
         {
           "id": "languages",
-          "alt": "Ngôn ngữ. Tỉ lệ ngôn ngữ: TypeScript 39.6%, JavaScript 29.2%, Go 14.2%, Python 8.5%, Khác 8.5%. Đây là dữ liệu mẫu.",
+          "alt": "Ngôn ngữ. Tỉ lệ ngôn ngữ: JavaScript 62.7%, Go 13.8%, TypeScript 8.1%, CSS 6.4%, Khác 9.1%.",
           "w": 630,
           "h": 400
         }
@@ -55,7 +55,7 @@
       "cards": [
         {
           "id": "streak",
-          "alt": "Chuỗi đóng góp. Đồ thị đóng góp 12 tháng gần nhất. Tổng 1030 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 34 ngày. Đây là dữ liệu mẫu.",
+          "alt": "Chuỗi đóng góp. Đồ thị đóng góp 12 tháng gần nhất. Tổng 776 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 12 ngày.",
           "w": 1280,
           "h": 340
         }
