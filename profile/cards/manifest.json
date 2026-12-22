@@ -1,0 +1,158 @@
+{
+  "rows": [
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "header",
+          "alt": "Gia Huy - Frontend Developer. Ảnh chân dung của Gia Huy dựng từ lưới 40x40 ô vuông, bên cạnh tên viết bằng font pixel trên lưới contribution graph. Frontend Developer, Hồ Chí Minh, Việt Nam.",
+          "w": 1280,
+          "h": 420
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "about",
+          "alt": "Giới thiệu. Lịch sử git log --graph kể về Gia Huy: hôm nay: feat: dựng profile README bằng SVG động; tuần này: docs: học Three.js và React Three Fiber; tháng trước: feat: ra mắt StreetVibe, web streetwear React + Go; 2024: init: bắt đầu học lập trình frontend.",
+          "w": 1280,
+          "h": 380
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "stack",
+          "alt": "Công nghệ. Công nghệ thường dùng: React, Next.js, React Native, Flutter, JavaScript, TypeScript, Tailwind CSS, Three.js, Node.js, Go, Java, PostgreSQL, FastAPI, Git, Docker, Vercel.",
+          "w": 1280,
+          "h": 386
+        }
+      ]
+    },
+    {
+      "width": 49,
+      "cards": [
+        {
+          "id": "stats",
+          "alt": "Số liệu GitHub. 845 commits, 31 PRs, 9 issues, 27 stars, 14 repos. Đây là dữ liệu mẫu.",
+          "w": 630,
+          "h": 400
+        },
+        {
+          "id": "languages",
+          "alt": "Ngôn ngữ. Tỉ lệ ngôn ngữ: TypeScript 39.6%, JavaScript 29.2%, Go 14.2%, Python 8.5%, Khác 8.5%. Đây là dữ liệu mẫu.",
+          "w": 630,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "streak",
+          "alt": "Chuỗi đóng góp. Đồ thị đóng góp 12 tháng gần nhất. Tổng 1030 đóng góp, chuỗi hiện tại 2 ngày, chuỗi dài nhất 34 ngày. Đây là dữ liệu mẫu.",
+          "w": 1280,
+          "h": 340
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "projects-heading",
+          "alt": "Dự án nổi bật. 4 dự án chọn lọc trên GitHub.",
+          "w": 1280,
+          "h": 120
+        }
+      ]
+    },
+    {
+      "width": 49,
+      "cards": [
+        {
+          "id": "project-1",
+          "alt": "PiggySense - Python. Web quản lý tài chính cá nhân, cho biết hôm nay bạn chi được bao nhiêu qua tâm trạng chú heo đất 3D. Ngôn ngữ chính Python. Thẻ: fastapi, react, three.js.",
+          "href": "https://github.com/huypg-bi/PiggySense",
+          "w": 630,
+          "h": 240
+        },
+        {
+          "id": "project-2",
+          "alt": "LunaPulse - Go. Web theo dõi chu kỳ kinh nguyệt, tối ưu cho người có chu kỳ không đều, cài được như ứng dụng. Ngôn ngữ chính Go. Thẻ: react, go, pwa.",
+          "href": "https://github.com/huypg-bi/LunaPulse",
+          "w": 630,
+          "h": 240
+        }
+      ]
+    },
+    {
+      "width": 49,
+      "cards": [
+        {
+          "id": "project-3",
+          "alt": "StreetVibe - JavaScript. Nền tảng thương mại điện tử streetwear, giao diện React với backend Go microservices. Ngôn ngữ chính JavaScript. Thẻ: react, go, e-commerce.",
+          "href": "https://github.com/huypg-bi/StreetVibe",
+          "w": 630,
+          "h": 240
+        },
+        {
+          "id": "project-4",
+          "alt": "Portfolio - JavaScript. Portfolio 3D voxel: góc bàn làm việc IT, camera chuyển cảnh theo cuộn trang. Ngôn ngữ chính JavaScript. Thẻ: next.js, three.js, gsap.",
+          "href": "https://github.com/huypg-bi/Portfolio",
+          "w": 630,
+          "h": 240
+        }
+      ]
+    },
+    {
+      "width": 23,
+      "cards": [
+        {
+          "id": "link-1",
+          "alt": "Facebook. Liên kết tới Facebook.",
+          "href": "https://www.facebook.com/huypg.bi",
+          "w": 240,
+          "h": 96
+        },
+        {
+          "id": "link-2",
+          "alt": "GitHub. Liên kết tới GitHub.",
+          "href": "https://github.com/huypg-bi",
+          "w": 240,
+          "h": 96
+        },
+        {
+          "id": "link-3",
+          "alt": "LinkedIn. Liên kết tới LinkedIn.",
+          "href": "https://www.linkedin.com/in/huypg",
+          "w": 240,
+          "h": 96
+        },
+        {
+          "id": "link-4",
+          "alt": "Email. Liên kết tới Email.",
+          "href": "mailto:phamgiahuy2707@gmail.com",
+          "w": 240,
+          "h": 96
+        }
+      ]
+    },
+    {
+      "width": 100,
+      "cards": [
+        {
+          "id": "footer",
+          "alt": "git push origin main. Lệnh git push origin main, thanh ô vuông chạy đầy và dòng Everything up-to-date.",
+          "w": 1280,
+          "h": 190
+        }
+      ]
+    }
+  ]
+}

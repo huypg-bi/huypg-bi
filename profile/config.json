@@ -1,0 +1,163 @@
+{
+  "username": "huypg-bi",
+  "name": "Gia Huy",
+  "role": "Frontend Developer",
+  "location": "Hồ Chí Minh, Việt Nam",
+  "accent": {
+    "name": "blue",
+    "hue": 220
+  },
+  "photo": {
+    "path": "profile/assets/photo.png",
+    "crop": {
+      "left": 20,
+      "top": 60,
+      "size": 964
+    },
+    "silhouette": [[0, 0], [1024, 0], [1024, 1024], [0, 1024]],
+    "erase": [
+      {
+        "x": 878,
+        "y": 872,
+        "w": 62,
+        "h": 70
+      }
+    ]
+  },
+  "about": [
+    {
+      "message": "feat: dựng profile README bằng SVG động",
+      "date": "hôm nay"
+    },
+    {
+      "message": "docs: học Three.js và React Three Fiber",
+      "date": "tuần này"
+    },
+    {
+      "message": "feat: ra mắt StreetVibe, web streetwear React + Go",
+      "date": "tháng trước"
+    },
+    {
+      "message": "init: bắt đầu học lập trình frontend",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "React Native",
+      "icon": "react-native"
+    },
+    {
+      "name": "Flutter",
+      "icon": "flutter"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Three.js",
+      "icon": "threedotjs"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Go",
+      "icon": "go"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Vercel",
+      "icon": "vercel"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PiggySense",
+      "url": "https://github.com/huypg-bi/PiggySense",
+      "description": "Web quản lý tài chính cá nhân, cho biết hôm nay bạn chi được bao nhiêu qua tâm trạng chú heo đất 3D.",
+      "language": "Python",
+      "tags": ["fastapi", "react", "three.js"]
+    },
+    {
+      "name": "LunaPulse",
+      "url": "https://github.com/huypg-bi/LunaPulse",
+      "description": "Web theo dõi chu kỳ kinh nguyệt, tối ưu cho người có chu kỳ không đều, cài được như ứng dụng.",
+      "language": "Go",
+      "tags": ["react", "go", "pwa"]
+    },
+    {
+      "name": "StreetVibe",
+      "url": "https://github.com/huypg-bi/StreetVibe",
+      "description": "Nền tảng thương mại điện tử streetwear, giao diện React với backend Go microservices.",
+      "language": "JavaScript",
+      "tags": ["react", "go", "e-commerce"]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://github.com/huypg-bi/Portfolio",
+      "description": "Portfolio 3D voxel: góc bàn làm việc IT, camera chuyển cảnh theo cuộn trang.",
+      "language": "JavaScript",
+      "tags": ["next.js", "three.js", "gsap"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/huypg.bi",
+      "icon": "facebook"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/huypg-bi",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/huypg",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:phamgiahuy2707@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
